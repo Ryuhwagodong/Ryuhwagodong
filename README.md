@@ -1,4 +1,4 @@
-# 📀 Hello. New.
+# Let's Cheeeese 🧀
 
 Artist working across Art, Design, and Technology.
 
@@ -10,7 +10,7 @@ Artist working across Art, Design, and Technology.
 - 2022 | 팀 알록달록 작사.
 - 2024 | Pro Debut. (Debut Work : 고동마을)
 - 2026 | 『여름과 메아리』 저자 (National Library of Korea.)
-- 2027 | Team PACD
+- 2027 | Team Run Away Cheese Burger. (27년 서울 사진,회화 2인전)
 
 ## Key Awards
 
