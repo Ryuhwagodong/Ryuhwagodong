@@ -1,36 +1,28 @@
-# Let's Cheeeese 🧀
+## 작가 소개
 
-Artist working across Art, Design, and Technology.
+2026년, 『여름과 메아리』 시집 출간을 시작으로 문학 작가 데뷔. 미술 작가로 큰 성공을 이루고 싶었으나 그 꿈은 도전 중이며 현재는 작사가를 위해 글 작가의 길을 걷고 있는 중이다.
 
-## About
+## 이력
 
-- Founder of ©RHGDA.
+2018년.
+- 『소변은 노랗다』 드로잉작.
 
-- 2018 | 『소변은 노랗다』 회화작.
-- 2024 | Pro Debut. (Debut Work : 고동마을)
-- 2026 | 『여름과 메아리』 저자 (National Library of Korea.)
-- 2027 | Team Run Away Cheese Burger. (27년 서울 사진,회화 2인전)
+2024년.
+- 『고동마을』 전시, 서울 Cafe Daon Gallery.
 
-## Key Featured Work
+2026년.
+- Apple Developer Academy @ POSTECH
+- 『여름과 메아리』 시집/가사집 출간작가.
 
-- [소변은 노랗다, 2019] * Fine Art
-- [고동마을, 2025] * Fine Art
-- [여름과 메아리, 2026] * Book
-- [도망치즈버거, 2027] * Exhibition
-- [RORORO, 2027] * Exhibition
+2027년.
+- 『녹색 아가미』 시집 정기 연재.
+- 『가제_도망친 곳에 낙원은 없다』 도망치즈버거 2인전, 서울 종묘.
 
-## Key Experience
-
-- 2024 | [Exhibition], Seoul Cafe Daon Gallery.
-- 2025 | [Logo Design | Cotanus] Registered trademark.
-- 2026 | Apple Developer Academy @ POSTECH
 
 ## Contact
 
-- [© RHGDA | Artist](https://www.hwagodong.com)
-- [© RHGDA | Brand](https://www.rhgda.com)
-- [© RHGDA | Instagram](https://www.instagram.com/ryuhwagodong/)
-- [© RHGDA | YouTube](https://www.youtube.com/@ryuhwagodong)
-- [© RHGDA | LinkedIn](https://www.linkedin.com/in/ryuhwagodong/)
+- [Artworks.](https://www.hwagodong.com)
+- [Instagram](https://www.instagram.com/ryuhwagodong/)
+- [LinkedIn](https://www.linkedin.com/in/ryuhwagodong/)
 
-© 2027 RHGDA. All Rights Reserved.
+© 2027 류화고동. All Rights Reserved.
